@@ -1,0 +1,9 @@
+{
+  "name": "resaneh-nama-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "dotenv": "^16.4.7", "express": "^4.21.2", "rss-parser": "^3.13.0" }
+}
