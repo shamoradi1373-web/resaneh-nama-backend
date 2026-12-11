@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: resaneh-nama
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: GROK_MODEL
+        value: grok-3-mini
+      - key: PODCAST_RSS
+        value: https://anchor.fm/s/10399ced4/podcast/rss
